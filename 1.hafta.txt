@@ -1,0 +1,59 @@
+Python
+
+Boşluk bırakmak için tab tuşunu kullan 
+sona iki nokta = (:) konur
+çalıştırırken sağ tık excetulu olan 
+veri tiplerini belirtmeden direkt yazabilirsin int a=5 yerine direkt a=5 diyebilirsin yada string b='damla' yerine direkt b='Damla' yazarak string olduğunu belli edebilirsin
+diziler yoktur onun yerine list vardır.
+list içi list (boyut) yapma önemli öğrenilmeli 
+tuple => mytuple = ("apple", "banana", "cherry")
+set => tekrarlama yapmaya izin vermiyor 
+dictionary => Önemli!! anahtar=değer 
+ thisdict = {
+  "brand": "Ford",
+  "model": "Mustang",
+  "year": 1964
+}
+
+İF ELSE KULLANIMI 
+
+a= int(input('1.sayi gir')  => klavyeden sayi girilmesini sağladık. Pythonda da klavyeden girilen her sayi string haldedir.dönüşüm gerekir
+b=input('2.sayi gir')     
+b=int(b) => iki şekilde de olur
+c=a-b
+if c>0:
+	print('1.sayi büyük')
+elif c<0: =>else if'in pythonda kullanılan şekli 
+	print('2.sayi büyük')
+
+else:
+	print ('iki sayi esittir')
+
+
+import random => 0-1 aralağında ve bir hazır kütüphaneyi açğırmada kullanılır  
+r= random.random()
+
+a= int(input('sayi gir')  => klavyeden sayi girilmesini sağladık. Pythonda da klavyeden girilen her sayi string haldedir.dönüşüm gerekir
+
+if a>0,5:
+	print('sayi büyük')
+elif a<0.5: =>else if'in pythonda kullanılan şekli 
+	print('sayi büyük')
+
+else:
+
+zar at tekse fener çiftse gs
+import random
+r=random.randint(a:1,b:6)
+print(r)
+if r%2==0
+	print('gs kazandı')
+else
+	print('fb kazandı')
+
+
+w3scool ile yine dizilimlere bakabiliriz
+sololearn => kur telefona arkadaşlarınla oyna kesin yap dedii. karşılıklı yarışma gibi gelişitirir 
+
+
+Damla GÜZELSOY
